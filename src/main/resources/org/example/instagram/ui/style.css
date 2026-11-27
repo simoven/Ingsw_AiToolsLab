@@ -1,0 +1,252 @@
+/* Instagram-like palette: white surfaces, light grey borders, blue primary action. */
+
+.root {
+    -fx-font-family: "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-base: #ffffff;
+    -fx-background-color: #fafafa;
+    -fx-text-fill: #262626;
+}
+
+/* ---------- Generic ---------- */
+
+.brand {
+    -fx-font-family: "Brush Script MT", "Segoe Script", cursive;
+    -fx-font-size: 30px;
+    -fx-text-fill: #262626;
+}
+
+.page-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.muted-label {
+    -fx-text-fill: #8e8e8e;
+}
+
+.empty-label {
+    -fx-text-fill: #8e8e8e;
+    -fx-font-size: 15px;
+}
+
+.card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dbdbdb;
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.input {
+    -fx-background-color: #fafafa;
+    -fx-border-color: #dbdbdb;
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 9 10 9 10;
+    -fx-font-size: 14px;
+}
+
+.input:focused {
+    -fx-border-color: #a8a8a8;
+}
+
+.message-error {
+    -fx-text-fill: #ed4956;
+    -fx-font-size: 13px;
+}
+
+.content-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #fafafa;
+    -fx-border-color: transparent;
+}
+
+.content-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ---------- Buttons ---------- */
+
+.button-primary {
+    -fx-background-color: #0095f6;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+
+.button-primary:hover {
+    -fx-background-color: #1877f2;
+}
+
+.button-primary:disabled {
+    -fx-opacity: 0.5;
+}
+
+.button-secondary {
+    -fx-background-color: #efefef;
+    -fx-text-fill: #262626;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #dbdbdb;
+}
+
+/* ---------- Login ---------- */
+
+.login-root {
+    -fx-background-color: #fafafa;
+    -fx-padding: 40;
+}
+
+.login-card {
+    -fx-padding: 36 40 36 40;
+    -fx-max-width: 350;
+    -fx-min-width: 320;
+}
+
+/* ---------- Main shell ---------- */
+
+.main-root {
+    -fx-background-color: #fafafa;
+}
+
+.navbar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #dbdbdb transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10 20 10 20;
+}
+
+.navbar .brand {
+    -fx-padding: 0 20 0 0;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #262626;
+    -fx-padding: 6 12 6 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: #efefef;
+}
+
+.nav-button-active {
+    -fx-font-weight: bold;
+    -fx-background-color: #efefef;
+}
+
+.nav-button-danger {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ed4956;
+    -fx-padding: 6 12 6 12;
+    -fx-cursor: hand;
+}
+
+.nav-button-danger:hover {
+    -fx-background-color: #fdecee;
+}
+
+.content-area {
+    -fx-background-color: #fafafa;
+}
+
+.page {
+    -fx-background-color: #fafafa;
+}
+
+/* ---------- Feed ---------- */
+
+.post-author {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.post-image {
+    -fx-background-color: #000000;
+}
+
+.like-button,
+.like-button-active {
+    -fx-background-color: transparent;
+    -fx-font-size: 22px;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.like-button {
+    -fx-text-fill: #262626;
+}
+
+.like-button-active {
+    -fx-text-fill: #ed4956;
+}
+
+.like-count {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+/* ---------- Explore ---------- */
+
+.user-row {
+    -fx-padding: 12 16 12 16;
+}
+
+.user-name {
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+}
+
+/* ---------- Profile ---------- */
+
+.profile-header {
+    -fx-padding: 12 0 12 0;
+}
+
+.profile-username {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.stat {
+    -fx-spacing: 2;
+}
+
+.stat-value {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.stat-label {
+    -fx-text-fill: #8e8e8e;
+    -fx-font-size: 13px;
+}
+
+.people-list {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dbdbdb;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.thumbnail {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 4, 0, 0, 1);
+}
+
+.preview-frame {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dbdbdb;
+    -fx-border-width: 1;
+    -fx-alignment: center;
+}

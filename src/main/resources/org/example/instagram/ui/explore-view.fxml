@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="16" styleClass="page" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.instagram.ui.ExploreController">
+    <padding>
+        <Insets bottom="24" left="24" right="24" top="24"/>
+    </padding>
+    <Label styleClass="page-title" text="Explore people"/>
+    <ScrollPane fitToWidth="true" styleClass="content-scroll" VBox.vgrow="ALWAYS">
+        <content>
+            <VBox fx:id="usersBox" alignment="TOP_CENTER" spacing="12" maxWidth="560">
+                <padding>
+                    <Insets bottom="12" left="12" right="12" top="12"/>
+                </padding>
+            </VBox>
+        </content>
+    </ScrollPane>
+</VBox>

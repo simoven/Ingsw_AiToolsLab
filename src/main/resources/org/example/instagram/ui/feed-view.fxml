@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="16" styleClass="page" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.instagram.ui.FeedController">
+    <padding>
+        <Insets bottom="24" left="24" right="24" top="24"/>
+    </padding>
+    <Label styleClass="page-title" text="Feed"/>
+    <Label fx:id="emptyLabel" styleClass="empty-label" text="Nothing here yet. Follow people in Explore to see their photos." wrapText="true" visible="false" managed="false"/>
+    <ScrollPane fitToWidth="true" styleClass="content-scroll" VBox.vgrow="ALWAYS">
+        <content>
+            <VBox fx:id="postsBox" alignment="TOP_CENTER" spacing="24">
+                <padding>
+                    <Insets bottom="12" left="12" right="12" top="12"/>
+                </padding>
+            </VBox>
+        </content>
+    </ScrollPane>
+</VBox>

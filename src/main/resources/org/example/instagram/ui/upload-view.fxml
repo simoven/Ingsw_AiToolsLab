@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="16" styleClass="page" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.instagram.ui.UploadController">
+    <padding>
+        <Insets bottom="24" left="24" right="24" top="24"/>
+    </padding>
+    <Label styleClass="page-title" text="New post"/>
+
+    <StackPane styleClass="preview-frame" prefWidth="470" prefHeight="470">
+        <ImageView fx:id="previewView" fitWidth="470" fitHeight="470" preserveRatio="true" pickOnBounds="true"/>
+    </StackPane>
+
+    <Label fx:id="fileLabel" styleClass="muted-label" text="No file selected"/>
+    <Button fx:id="chooseButton" onAction="#onChoose" styleClass="button-secondary" text="Choose photo"/>
+    <Button fx:id="publishButton" onAction="#onPublish" styleClass="button-primary" text="Share" disable="true"/>
+    <Label fx:id="statusLabel" styleClass="message-error" wrapText="true"/>
+</VBox>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_CENTER" spacing="20" styleClass="page" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.instagram.ui.ProfileController">
+    <padding>
+        <Insets bottom="24" left="24" right="24" top="24"/>
+    </padding>
+
+    <VBox alignment="CENTER" spacing="8" styleClass="profile-header">
+        <Label fx:id="usernameLabel" styleClass="profile-username"/>
+        <HBox alignment="CENTER" spacing="32">
+            <VBox alignment="CENTER" styleClass="stat">
+                <Label fx:id="postCountLabel" styleClass="stat-value" text="0"/>
+                <Label styleClass="stat-label" text="posts"/>
+            </VBox>
+            <VBox alignment="CENTER" styleClass="stat">
+                <Label fx:id="followerCountLabel" styleClass="stat-value" text="0"/>
+                <Label styleClass="stat-label" text="followers"/>
+            </VBox>
+            <VBox alignment="CENTER" styleClass="stat">
+                <Label fx:id="followingCountLabel" styleClass="stat-value" text="0"/>
+                <Label styleClass="stat-label" text="following"/>
+            </VBox>
+        </HBox>
+    </VBox>
+
+    <TabPane styleClass="profile-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+        <tabs>
+            <Tab text="Posts">
+                <content>
+                    <ScrollPane fitToWidth="true" styleClass="content-scroll">
+                        <content>
+                            <FlowPane fx:id="postsPane" hgap="8" vgap="8" alignment="TOP_CENTER">
+                                <padding>
+                                    <Insets bottom="12" left="12" right="12" top="12"/>
+                                </padding>
+                            </FlowPane>
+                        </content>
+                    </ScrollPane>
+                </content>
+            </Tab>
+            <Tab text="Followers">
+                <content>
+                    <ListView fx:id="followersList" styleClass="people-list"/>
+                </content>
+            </Tab>
+            <Tab text="Following">
+                <content>
+                    <ListView fx:id="followingList" styleClass="people-list"/>
+                </content>
+            </Tab>
+        </tabs>
+    </TabPane>
+</VBox>
